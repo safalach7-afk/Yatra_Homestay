@@ -1,0 +1,12 @@
+Django>=5.1,<5.3
+djangorestframework
+djangorestframework-simplejwt
+drf-spectacular
+django-filter
+django-cors-headers
+Pillow
+python-dotenv
+dj-database-url
+psycopg[binary]
+django-ckeditor-5
+nh3
